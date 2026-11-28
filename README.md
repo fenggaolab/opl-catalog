@@ -35,7 +35,7 @@ gh attestation verify catalog-index.json \
   --source-digest <catalog-commit>
 ```
 
-Each catalog commit preserves its own payload manifests. The index embeds the current payload for each entry. Earlier payloads published before the catalog split are available in the [last Framework package tree before the split](https://github.com/gaofeng21cn/one-person-lab/tree/0217da56d1c672f2b3f94afa56541f3d3449b29f/contracts/opl-framework/packages/payloads).
+Each catalog commit preserves its own payload manifests. The index embeds the current payload for each entry, and `validate-catalog.mjs` enforces a strict 1:1 match between `packages/payloads/` on disk and active `v1`/`v2_release` payload references (no orphaned historical payloads). Earlier payloads published before the catalog split are available in the [last Framework package tree before the split](https://github.com/gaofeng21cn/one-person-lab/tree/0217da56d1c672f2b3f94afa56541f3d3449b29f/contracts/opl-framework/packages/payloads).
 
 ## Maintenance
 

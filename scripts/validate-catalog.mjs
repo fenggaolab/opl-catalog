@@ -11,6 +11,7 @@ const { index } = buildCatalogIndex(repoRoot);
 assert.equal(index.schema_version, 'opl_software_catalog_index.v1');
 assert.equal(index.catalog_id, 'public-registry:opl');
 
+const referencedPayloads = new Set();
 for (const entry of index.packages) {
   assert.notEqual(entry.package_id, 'opl-channel-weixin', 'opl-channel-weixin is a native Studio DSH plugin, not a catalog package');
   assert.notEqual(entry.package_id, 'opl-link-desktop-connector', 'opl-link-desktop-connector is retired and must not appear in the catalog');
@@ -23,9 +24,26 @@ for (const entry of index.packages) {
   if (entry.payload_path) {
     assert.equal(entry.payload_path, `packages/payloads/${entry.package_id}-${entry.version}.json`, `${entry.package_id} payload_path must match version`);
     assert.match(entry.payload_sha256, /^sha256:[0-9a-f]{64}$/);
+    referencedPayloads.add(entry.payload_path);
+  }
+  const v2PayloadRef = entry.manifest?.v2_release?.payload_manifest_ref;
+  if (v2PayloadRef) {
+    const v2PayloadPath = `packages/${v2PayloadRef}`;
+    assert.ok(fs.existsSync(path.join(repoRoot, v2PayloadPath)), `${entry.package_id} v2_release payload is missing: ${v2PayloadPath}`);
+    referencedPayloads.add(v2PayloadPath);
   }
   assert.match(entry.allowlist_sha256, /^sha256:[0-9a-f]{64}$/);
 }
+
+const payloadsDir = path.join(repoRoot, 'packages', 'payloads');
+const diskPayloads = fs.existsSync(payloadsDir)
+  ? fs.readdirSync(payloadsDir).filter((name) => name.endsWith('.json')).sort().map((name) => `packages/payloads/${name}`)
+  : [];
+assert.deepEqual(
+  diskPayloads,
+  [...referencedPayloads].sort(),
+  'packages/payloads/ must match active v1 and v2_release payload references 1:1 (no orphaned payloads)',
+);
 
 const allowlistsDir = path.join(repoRoot, 'allowlists');
 const diskAllowlists = fs.readdirSync(allowlistsDir).filter((name) => name.endsWith('.json')).sort();
