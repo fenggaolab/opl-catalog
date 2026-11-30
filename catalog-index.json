@@ -8995,7 +8995,7 @@
       "version": "0.3.3",
       "visibility": "public",
       "manifest_path": "packages/agents/mas.json",
-      "manifest_sha256": "sha256:e18d239fc94a5f72a95a04f5325005a0ae963f88dd01502292f648c5f10569b2",
+      "manifest_sha256": "sha256:2c2cc952fa4736cc0fdecaebb20c29a90f9c68d84573a2fb06c9dbb435e902c3",
       "payload_path": "packages/payloads/mas-0.3.3.json",
       "payload_sha256": "sha256:b0444b5cd5078dc4d57c927a0201c94b3cfa2d61fdcdfb848fc9e5d8d82b0adc",
       "allowlist_path": "allowlists/mas.json",
@@ -9238,10 +9238,10 @@
           }
         },
         "v2_release": {
-          "version": "0.3.5",
-          "source_commit": "4c489a0cb42f24248e7f0235f4de5e10ea8aaaaf",
-          "payload_manifest_ref": "payloads/mas-0.3.5.json",
-          "payload_sha256": "sha256:66c724d3c38d25e835de8fa8b9f0779946dc5b0dec98379b5de31c9af12d176b",
+          "version": "0.3.6",
+          "source_commit": "f2b1038a16dc56afcda37fcc2a762d25566a4edf",
+          "payload_manifest_ref": "payloads/mas-0.3.6.json",
+          "payload_sha256": "sha256:6f9cb6725a450c43cee75d0cd9d37d7a1c3dee907339b795606627d407966b5e",
           "icon_ref": "assets/branding/medautoscience-logo.png"
         }
       },
