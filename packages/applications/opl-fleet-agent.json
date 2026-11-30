@@ -159,9 +159,9 @@
     "software_type": "application"
   },
   "v2_release": {
-    "version": "0.2.57",
-    "source_commit": "510e6f09df0871bab06148fa68c79002089f6602",
-    "payload_manifest_ref": "payloads/opl-fleet-agent-0.2.57.json",
-    "payload_sha256": "sha256:006e6aa70f00b7f1daf7ef5646a2559f60c5a70e9b2add5e16357ad520f504af"
+    "version": "0.2.58",
+    "source_commit": "881107e38c6e9f0b116551c734c3ff106ea1358c",
+    "payload_manifest_ref": "payloads/opl-fleet-agent-0.2.58.json",
+    "payload_sha256": "sha256:2bb60f2a3b50dca8d463224b748154f4d67619d040f197e69a31190b1c5c84d9"
   }
 }

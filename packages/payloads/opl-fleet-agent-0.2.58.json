@@ -1,15 +1,15 @@
 {
   "package_format": "v2",
   "package_id": "opl-fleet-agent",
-  "package_version": "0.2.57",
-  "source_commit": "510e6f09df0871bab06148fa68c79002089f6602",
+  "package_version": "0.2.58",
+  "source_commit": "881107e38c6e9f0b116551c734c3ff106ea1358c",
   "source_repo": "https://github.com/gaofeng21cn/opl-fleet-agent.git",
   "source_root": "plugins/opl-fleet-agent",
-  "archive_sha256": "sha256:bb10b08c59a283ce05965d863e4105f6e4b1b0de5c50b50a63b16d76e58f0f0d",
+  "archive_sha256": "sha256:2495ea01f5018d74eacaac95c6324b6ff4dd65bff07c8e3c0adee59fac59d8b2",
   "file_count": 9,
   "content_lock": {
     "algorithm": "sha256",
     "canonicalization": "ordered_path_length_file_length_bytes",
-    "digest": "sha256:892b082d726c05bcdb5a36ae56ff4956c301a46a53bebabf355bd233ce2a2fd0"
+    "digest": "sha256:40ec65d15058147087e542fdf88b9e00b8719edd58535ff644f8a4f7c08c34fc"
   }
 }

@@ -19408,7 +19408,7 @@
       "version": "0.2.56",
       "visibility": "public",
       "manifest_path": "packages/applications/opl-fleet-agent.json",
-      "manifest_sha256": "sha256:81fb4c6604ecc050308881eba9b86cb41d12f529ce75a4841dfd3ac4f4b61448",
+      "manifest_sha256": "sha256:546780848f3e33fba7b3955977e76dcbab313c8e630298967133ecff72812b07",
       "payload_path": "packages/payloads/opl-fleet-agent-0.2.56.json",
       "payload_sha256": "sha256:4f6d2ffcc8ef60aec722a05f3a68a633e2c370502d3371e061daffdafe6229e1",
       "allowlist_path": "allowlists/opl-fleet-agent.json",
@@ -19574,10 +19574,10 @@
           "software_type": "application"
         },
         "v2_release": {
-          "version": "0.2.57",
-          "source_commit": "510e6f09df0871bab06148fa68c79002089f6602",
-          "payload_manifest_ref": "payloads/opl-fleet-agent-0.2.57.json",
-          "payload_sha256": "sha256:006e6aa70f00b7f1daf7ef5646a2559f60c5a70e9b2add5e16357ad520f504af"
+          "version": "0.2.58",
+          "source_commit": "881107e38c6e9f0b116551c734c3ff106ea1358c",
+          "payload_manifest_ref": "payloads/opl-fleet-agent-0.2.58.json",
+          "payload_sha256": "sha256:2bb60f2a3b50dca8d463224b748154f4d67619d040f197e69a31190b1c5c84d9"
         }
       },
       "payload": {
