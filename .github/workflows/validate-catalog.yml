@@ -34,7 +34,7 @@ jobs:
   attest:
     name: Attest the official catalog index
     needs: validate
-    if: github.event_name == 'push' && github.repository == 'gaofeng21cn/opl-catalog' && github.ref == 'refs/heads/main'
+    if: github.event_name == 'push' && github.repository == 'fenggaolab/opl-catalog' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:
       contents: read
