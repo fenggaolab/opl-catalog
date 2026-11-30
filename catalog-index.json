@@ -18151,7 +18151,7 @@
         }
       },
       "manifest_path": "packages/agents/occ.json",
-      "manifest_sha256": "sha256:ca1a81639ebda6dbedc80a662503f1ba915727fc0d836c26fe2eda02f5f5f40e",
+      "manifest_sha256": "sha256:3bd817be3a15a9d93ebbd8d3cd8899bd48c9b6aeda39543c82b80e805a1a047f",
       "payload_path": "packages/payloads/occ-0.2.4.json",
       "payload_sha256": "sha256:b6b30098626d845801d1605255e8fa0ea866772a97fa098f7912a3a3453bcc89",
       "allowlist_path": "allowlists/occ.json",
@@ -18342,10 +18342,10 @@
           }
         },
         "v2_release": {
-          "version": "0.2.6",
-          "source_commit": "a953bbfaf21306e6350392a91d4361bdb583fc1d",
-          "payload_manifest_ref": "payloads/occ-0.2.6.json",
-          "payload_sha256": "sha256:3dcaa747a4000c7ec8746e435805636e007e9ab389cb014e31c0bf916745ef45"
+          "version": "0.2.7",
+          "source_commit": "10c4fcb476f799125f64641fea8f88f5ad70c80f",
+          "payload_manifest_ref": "payloads/occ-0.2.7.json",
+          "payload_sha256": "sha256:e570ad48b2e7df614fc889262be8c61d2f9a93fba07c529a840c5e6b7f511c9b"
         }
       },
       "payload": {
