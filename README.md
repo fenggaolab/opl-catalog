@@ -29,8 +29,8 @@ The validation workflow checks the committed index against the descriptors. A su
 
 ```bash
 gh attestation verify catalog-index.json \
-  --repo gaofeng21cn/opl-catalog \
-  --signer-workflow gaofeng21cn/opl-catalog/.github/workflows/validate-catalog.yml \
+  --repo fenggaolab/opl-catalog \
+  --signer-workflow fenggaolab/opl-catalog/.github/workflows/validate-catalog.yml \
   --source-ref refs/heads/main \
   --source-digest <catalog-commit>
 ```

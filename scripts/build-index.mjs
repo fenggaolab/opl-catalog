@@ -172,7 +172,7 @@ export function buildCatalogIndex(repoRoot) {
       schema_version: 'opl_software_catalog_index.v1',
       catalog_id: 'public-registry:opl',
       catalog_name: 'OPL Official Software Catalog',
-      catalog_repo: 'https://github.com/gaofeng21cn/opl-catalog.git',
+      catalog_repo: 'https://github.com/fenggaolab/opl-catalog.git',
       categories: CATEGORIES,
       package_count: entries.length,
       counts_by_category: countsByCategory,
