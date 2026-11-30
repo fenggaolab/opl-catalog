@@ -158,10 +158,10 @@
     }
   },
   "v2_release": {
-    "version": "0.4.16",
-    "source_commit": "d2b8e3cba597afc8893e18a4189fe5d30d6a6609",
-    "payload_manifest_ref": "payloads/oma-0.4.16.json",
-    "payload_sha256": "sha256:17219eb9f4eaa3cdcc7fc7fd0d42c27155e75b1452b3c12855505238b536de11",
+    "version": "0.4.17",
+    "source_commit": "9742139406ef20fc238eba199f21d0812786f637",
+    "payload_manifest_ref": "payloads/oma-0.4.17.json",
+    "payload_sha256": "sha256:8871da59c41a037e0f67d2951787324777d47d75b6ef4900a3ef888f6074edaf",
     "icon_ref": "assets/branding/opl-meta-agent-logo.png"
   }
 }
