@@ -20860,7 +20860,7 @@
       "version": "0.5.5",
       "visibility": "public",
       "manifest_path": "packages/applications/opl-persona.json",
-      "manifest_sha256": "sha256:8f690048905a2e3f9d992655aaea2cca76f022026953f40370dfcaa9c191cb3e",
+      "manifest_sha256": "sha256:7f30fa7d58bb9add23ec046e9a3faa219898d9fb1050768e5ba349bf839add5b",
       "payload_path": "packages/payloads/opl-persona-0.5.5.json",
       "payload_sha256": "sha256:650e79b5f78a28cd5ea997be67776eb0003994be8b74c4f8abde36c85d51547d",
       "allowlist_path": "allowlists/opl-persona.json",
@@ -21398,10 +21398,10 @@
           "icon_ref": "assets/icon.png"
         },
         "v2_release": {
-          "version": "0.5.9",
-          "source_commit": "a1157f7fa40924103208cab543c0164bb91b79e8",
-          "payload_manifest_ref": "payloads/opl-persona-0.5.9.json",
-          "payload_sha256": "sha256:68bde2e6bbc747b6c14d4a36443a7d283ed2258930110deb6c905ae73a133501",
+          "version": "0.5.10",
+          "source_commit": "2b54c7e7e4f9a96d9a8562a54c4c2e8ae5506700",
+          "payload_manifest_ref": "payloads/opl-persona-0.5.10.json",
+          "payload_sha256": "sha256:df6682280ed76e42e23d79a71c761112ff9ab220805653ed01f9a09ddb3ae6cf",
           "icon_ref": "assets/icon.png"
         }
       },
