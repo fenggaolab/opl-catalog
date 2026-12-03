@@ -569,7 +569,8 @@
       "en-US": "Required MAS paper and MAG grant capability Skills."
     },
     "home_shortcuts": [],
-    "software_type": "dependency"
+    "software_type": "dependency",
+    "icon_ref": "assets/branding/mas-scholar-skills-logo.png"
   },
   "v2_release": {
     "version": "0.2.35",

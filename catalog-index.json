@@ -10834,7 +10834,7 @@
       "version": "0.2.33",
       "visibility": "public",
       "manifest_path": "packages/dependencies/mas-scholar-skills.json",
-      "manifest_sha256": "sha256:10579fe06b4c6eb4aa822e4f5d95069ecf5dec7db9bad71723838a00697fbad7",
+      "manifest_sha256": "sha256:4c55c8688b6a1b001542b84ffc00a1c650115d10739eaa68d193ffe1986d1a68",
       "payload_path": "packages/payloads/mas-scholar-skills-0.2.33.json",
       "payload_sha256": "sha256:35eea4a348e2587db6e269793d0ee06177b58b3c9804cb73f3dee2ab63dfe729",
       "allowlist_path": "allowlists/mas-scholar-skills.json",
@@ -11410,7 +11410,8 @@
             "en-US": "Required MAS paper and MAG grant capability Skills."
           },
           "home_shortcuts": [],
-          "software_type": "dependency"
+          "software_type": "dependency",
+          "icon_ref": "assets/branding/mas-scholar-skills-logo.png"
         },
         "v2_release": {
           "version": "0.2.35",
@@ -19408,7 +19409,7 @@
       "version": "0.2.56",
       "visibility": "public",
       "manifest_path": "packages/applications/opl-fleet-agent.json",
-      "manifest_sha256": "sha256:546780848f3e33fba7b3955977e76dcbab313c8e630298967133ecff72812b07",
+      "manifest_sha256": "sha256:f1a4eca2a95d095abceed721910e516b80b32a79d4efd508172cf6f1d9ee114a",
       "payload_path": "packages/payloads/opl-fleet-agent-0.2.56.json",
       "payload_sha256": "sha256:4f6d2ffcc8ef60aec722a05f3a68a633e2c370502d3371e061daffdafe6229e1",
       "allowlist_path": "allowlists/opl-fleet-agent.json",
@@ -19571,13 +19572,15 @@
             "en-US": "Inspect local Fleet Agent health and telemetry."
           },
           "home_shortcuts": [],
-          "software_type": "application"
+          "software_type": "application",
+          "icon_ref": "Resources/AppIcon.png"
         },
         "v2_release": {
           "version": "0.2.58",
           "source_commit": "881107e38c6e9f0b116551c734c3ff106ea1358c",
           "payload_manifest_ref": "payloads/opl-fleet-agent-0.2.58.json",
-          "payload_sha256": "sha256:2bb60f2a3b50dca8d463224b748154f4d67619d040f197e69a31190b1c5c84d9"
+          "payload_sha256": "sha256:2bb60f2a3b50dca8d463224b748154f4d67619d040f197e69a31190b1c5c84d9",
+          "icon_ref": "Resources/AppIcon.png"
         }
       },
       "payload": {
@@ -21973,7 +21976,7 @@
       "version": "0.3.5",
       "visibility": "public",
       "manifest_path": "packages/agents/rca.json",
-      "manifest_sha256": "sha256:9b181bef0fbe48c42239374e116da2c834700cffeca304adb35279ce63b9a054",
+      "manifest_sha256": "sha256:a07209e0cd9c26ec19e698ff1e2b5e76750572c53f68106042c88b2d15a508bc",
       "payload_path": "packages/payloads/rca-0.3.5.json",
       "payload_sha256": "sha256:0120dcff7b2427ed034a00fc9ff2ab318b825809bfdd6b018e21e2c96f991e9a",
       "allowlist_path": "allowlists/rca.json",
@@ -22012,7 +22015,7 @@
             }
           ],
           "software_type": "agent",
-          "icon_ref": "assets/icon.png"
+          "icon_ref": "assets/branding/redcube-ai-logo.png"
         },
         "publisher": "one-person-lab",
         "version": "0.3.5",

@@ -156,12 +156,14 @@
       "en-US": "Inspect local Fleet Agent health and telemetry."
     },
     "home_shortcuts": [],
-    "software_type": "application"
+    "software_type": "application",
+    "icon_ref": "Resources/AppIcon.png"
   },
   "v2_release": {
     "version": "0.2.58",
     "source_commit": "881107e38c6e9f0b116551c734c3ff106ea1358c",
     "payload_manifest_ref": "payloads/opl-fleet-agent-0.2.58.json",
-    "payload_sha256": "sha256:2bb60f2a3b50dca8d463224b748154f4d67619d040f197e69a31190b1c5c84d9"
+    "payload_sha256": "sha256:2bb60f2a3b50dca8d463224b748154f4d67619d040f197e69a31190b1c5c84d9",
+    "icon_ref": "Resources/AppIcon.png"
   }
 }

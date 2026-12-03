@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/branding/opl-catalog-logo.png" alt="OPL Software Catalog logo" width="132" />
+</p>
+
 # OPL Official Software Catalog (`opl-catalog`)
 
 Official software catalog and static package index for the **One Person Lab (OPL)** ecosystem.
