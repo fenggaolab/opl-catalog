@@ -25,6 +25,8 @@ The catalog contains the published metadata for public and restricted packages. 
 
 ## Publication & History
 
+[`daily-release-packages.json`](daily-release-packages.json) lists the registered packages that opt into automatic version preparation, catalog projection and publication. Other registered packages are manual-only and remain available through the same Software Center index and access rules. Select a package explicitly in the Framework's Daily OPL Package Channel workflow to run its release lane on demand.
+
 The validation workflow checks the committed index against the descriptors. A successful run on this repository's `main` branch also records GitHub artifact provenance for those exact index bytes. For an independent verification, fetch the index at its immutable catalog commit and run the following command.
 
 ```bash
