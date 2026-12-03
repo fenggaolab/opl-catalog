@@ -20863,7 +20863,7 @@
       "version": "0.5.5",
       "visibility": "public",
       "manifest_path": "packages/applications/opl-persona.json",
-      "manifest_sha256": "sha256:7f30fa7d58bb9add23ec046e9a3faa219898d9fb1050768e5ba349bf839add5b",
+      "manifest_sha256": "sha256:3bc99170b54325ec46595916660f07205979c3444a86fe2b1bfd0c2311c0bf16",
       "payload_path": "packages/payloads/opl-persona-0.5.5.json",
       "payload_sha256": "sha256:650e79b5f78a28cd5ea997be67776eb0003994be8b74c4f8abde36c85d51547d",
       "allowlist_path": "allowlists/opl-persona.json",
@@ -21389,12 +21389,12 @@
             "en-US": "OPL Persona"
           },
           "description_i18n": {
-            "zh-CN": "协调 OPL Relay、Obsidian 与实验室网站中获准使用的个人上下文。",
-            "en-US": "Coordinate approved personal context across OPL Relay, Obsidian, and the lab website."
+            "zh-CN": "协调 MailX、Obsidian 与实验室网站中获准使用的个人上下文。",
+            "en-US": "Coordinate approved personal context across MailX, Obsidian, and the lab website."
           },
           "session_routing_summary_i18n": {
-            "zh-CN": "协调 OPL Relay、Obsidian 与实验室网站中获准使用的个人上下文。",
-            "en-US": "Coordinate approved personal context across OPL Relay, Obsidian, and the lab website."
+            "zh-CN": "协调 MailX、Obsidian 与实验室网站中获准使用的个人上下文。",
+            "en-US": "Coordinate approved personal context across MailX, Obsidian, and the lab website."
           },
           "home_shortcuts": [],
           "software_type": "application",
