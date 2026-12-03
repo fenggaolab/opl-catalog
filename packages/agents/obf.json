@@ -264,10 +264,10 @@
     }
   },
   "v2_release": {
-    "version": "0.4.6",
-    "source_commit": "9e07f2936f095edd592d22a6791870ff79190763",
-    "payload_manifest_ref": "payloads/obf-0.4.6.json",
-    "payload_sha256": "sha256:570210a3b095e85c6298e143e76ec5b312c811af5effa055f7d55a7aba6d679f",
+    "version": "0.4.7",
+    "source_commit": "cc91a5c2843867538c2473d22adef702ec97e6f1",
+    "payload_manifest_ref": "payloads/obf-0.4.7.json",
+    "payload_sha256": "sha256:54dcf949ef2f5e493c1e1ecb2dd746efdf819fadcfb62dee1cf4e26d8f11a7c1",
     "icon_ref": "assets/branding/opl-bookforge-logo.png"
   }
 }
