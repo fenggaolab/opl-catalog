@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="assets/branding/opl-catalog-logo.png" alt="OPL Software Catalog logo" width="132" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/branding/opl-catalog-logo-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/branding/opl-catalog-logo.png" />
+    <img src="assets/branding/opl-catalog-logo.png" alt="OPL Software Catalog logo" width="132" />
+  </picture>
 </p>
 
 # OPL Official Software Catalog (`opl-catalog`)
