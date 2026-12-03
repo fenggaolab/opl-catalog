@@ -1,0 +1,15 @@
+{
+  "package_format": "v2",
+  "package_id": "mas-scholar-skills",
+  "package_version": "0.2.36",
+  "source_commit": "1895a2013aab5b3eead1ea9297d12be610bc3d84",
+  "source_repo": "https://github.com/gaofeng21cn/mas-scholar-skills.git",
+  "source_root": ".",
+  "archive_sha256": "sha256:318f728cc7ac0c80470a27c29b6afd4ab112282d3719ebae747166bf9ca62cc9",
+  "file_count": 349,
+  "content_lock": {
+    "algorithm": "sha256",
+    "canonicalization": "ordered_path_length_file_length_bytes",
+    "digest": "sha256:39071aeb3614deb35131c4691964000188290e6f3dbc0fb4dd9c9aadd4b80d52"
+  }
+}
