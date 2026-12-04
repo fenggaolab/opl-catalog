@@ -38,6 +38,7 @@
     "docs/motion-studies.md",
     "docs/quality-audit-2026-11-01.json",
     "docs/quality-audit-2026-11-01.md",
+    "opl-package.json",
     "payloads/paper-theatre/mac_process_blood_v1/3d09cc8e8c95cd895612/USAGE.md",
     "payloads/paper-theatre/mac_process_blood_v1/3d09cc8e8c95cd895612/component.json",
     "payloads/paper-theatre/mac_process_blood_v1/3d09cc8e8c95cd895612/index.html",
@@ -177,6 +178,7 @@
     "records/paper-theatre/character_young_man_stand_v1/caea1b4d1dcdda34d0d8/record.json",
     "records/paper-theatre/character_young_man_walk_v1/8a2cbd2ee07455944f9c/record.json",
     "records/paper-theatre/cooked_mixed_grain_bowl_v1/a49adc7a02a42c303765/record.json",
+    "records/paper-theatre/direct_840061a64e09868f5a6b/cfbb80d8693b84163cbe/record.json",
     "records/paper-theatre/exercise_grip/e5689cd6c5f869f260e5/record.json",
     "records/paper-theatre/mac-filmcraft-kit-1-2/c7f326a152d3ee5e49ec/record.json",
     "records/paper-theatre/mac-paper-action-library-1-0/748566b958cd9fca2844/record.json",
@@ -596,7 +598,6 @@
     "tools/query_identity.py",
     "tools/repository_media.py",
     "tools/sync_from_workbench.py",
-    "tools/verify_catalog.py",
-    "opl-package.json"
+    "tools/verify_catalog.py"
   ]
 }
