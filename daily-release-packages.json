@@ -1,11 +1,23 @@
 [
+  "agent-old-photo-workflow",
+  "agent-session-vault",
+  "glkvm-native",
+  "iphone-steward",
+  "kindle-pilot",
+  "mac-media-assets",
   "mag",
   "mas",
   "mas-scholar-skills",
   "med-autocast",
+  "med-autopractice",
   "obf",
+  "occ",
+  "oma",
   "opl-fleet-agent",
   "opl-flow",
   "opl-persona",
-  "rca"
+  "photo-steward",
+  "rca",
+  "rednote-steward",
+  "travel-passport"
 ]
