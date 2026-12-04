@@ -11,6 +11,7 @@
     "README.md",
     "README.zh-CN.md",
     "agent/README.md",
+    "agent/knowledge/grant_golden_exemplars.md",
     "agent/knowledge/grant_strategy_memory.md",
     "agent/knowledge/owner_receipt_boundary.md",
     "agent/knowledge/package_authority.md",

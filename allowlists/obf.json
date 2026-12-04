@@ -11,6 +11,7 @@
     "agent/knowledge/README.md",
     "agent/knowledge/book-authority-boundary.md",
     "agent/knowledge/book-production-boundary.md",
+    "agent/knowledge/book_prose_exemplars.md",
     "agent/policies/README.md",
     "agent/policies/book-authority-policy.md",
     "agent/primary_skill/SKILL.md",

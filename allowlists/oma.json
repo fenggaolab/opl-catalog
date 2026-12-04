@@ -6,6 +6,9 @@
   "source_root": "plugins/opl-meta-agent",
   "paths": [
     ".codex-plugin/plugin.json",
+    "agent/knowledge/minimal_agent_exemplars.md",
+    "agent/primary_skill/SKILL.md",
+    "agent/stages/manifest.json",
     "assets/branding/opl-meta-agent-logo.png",
     "assets/icon.svg",
     "opl-package.json",

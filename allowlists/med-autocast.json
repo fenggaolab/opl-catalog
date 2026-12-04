@@ -26,6 +26,7 @@
     "skills/med-autocast/SKILL.md",
     "skills/med-autocast/agent/knowledge/README.md",
     "skills/med-autocast/agent/knowledge/domain_boundary.md",
+    "skills/med-autocast/agent/knowledge/script_hook_exemplars.md",
     "skills/med-autocast/agent/policies/README.md",
     "skills/med-autocast/agent/policies/production-policy.md",
     "skills/med-autocast/agent/primary_skill/SKILL.md",

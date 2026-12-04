@@ -130,6 +130,7 @@
     "docs/architecture.md",
     "docs/decisions.md",
     "docs/delivery/medical_display_boundary.md",
+    "docs/exemplars/manuscript_golden_exemplars.md",
     "docs/invariants.md",
     "docs/policies/domain_memory_markdown_first_policy.md",
     "docs/policies/quality/ai_first_quality_boundary.md",

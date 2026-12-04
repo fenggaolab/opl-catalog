@@ -18,6 +18,7 @@
     "agent/knowledge/ppt_source_adaptation.md",
     "agent/knowledge/ppt_style_calibration.md",
     "agent/knowledge/review_export_memory.md",
+    "agent/knowledge/slide_assertion_exemplars.md",
     "agent/knowledge/visual_truth_boundaries.md",
     "agent/policies/README.md",
     "agent/policies/markdown-route-policy.md",
