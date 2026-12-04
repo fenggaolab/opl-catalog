@@ -127,6 +127,7 @@
     "runtime/fixtures/README.md",
     "runtime/native_helpers/README.md",
     "runtime/native_helpers/bookforge_app_review.py",
+    "runtime/native_helpers/bookforge_canon.py",
     "runtime/native_helpers/bookforge_imagegen_asset.native-helper-probe.json",
     "runtime/native_helpers/bookforge_imagegen_asset.py",
     "runtime/native_helpers/bookforge_pdf_export.native-helper-probe.json",

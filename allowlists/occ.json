@@ -113,6 +113,8 @@
     "runtime/authority_functions/capital-decision-owner-handoff.ts",
     "runtime/fixtures/README.md",
     "runtime/native_helpers/README.md",
+    "runtime/native_helpers/portfolio_analytics.py",
+    "runtime/native_helpers/schwab_bridge.py",
     "scripts/validate_artifact.py",
     "skills/occ/SKILL.md",
     "tests/eval_cases.json",
