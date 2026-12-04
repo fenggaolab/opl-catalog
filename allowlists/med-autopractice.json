@@ -97,6 +97,7 @@
     "src/med_autopractice/adapters/declarative_ui.py",
     "src/med_autopractice/adapters/drivers/__init__.py",
     "src/med_autopractice/adapters/drivers/browser_cdp.py",
+    "src/med_autopractice/adapters/drivers/cua_mcp_driver.py",
     "src/med_autopractice/adapters/drivers/desktop_win.py",
     "src/med_autopractice/adapters/drivers/kvm_driver.py",
     "src/med_autopractice/adapters/drivers/ocr.py",
