@@ -139,9 +139,9 @@
   "owner_package_manifest_ref": "plugins/glkvm-native/opl-package.json",
   "owner_package_descriptor_ref": "opl-package.json",
   "v2_release": {
-    "version": "0.1.9",
-    "source_commit": "be86ad2cb317b08bcffaafac98499fc21a07bfa3",
-    "payload_manifest_ref": "payloads/glkvm-native-0.1.9.json",
-    "payload_sha256": "sha256:fe9d11fc14d4c68961b21b9f4caa860269eaec7f06a1ca09cde528d330b146bc"
+    "version": "0.1.10",
+    "source_commit": "aee365c9c9e5e6da94cbe9db0a0acd32787f586e",
+    "payload_manifest_ref": "payloads/glkvm-native-0.1.10.json",
+    "payload_sha256": "sha256:5eb8ad750047b5849485782fea611118a64c7d52e07b46bdacb204a4a2bf2b06"
   }
 }

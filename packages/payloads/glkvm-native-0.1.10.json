@@ -1,0 +1,15 @@
+{
+  "package_format": "v2",
+  "package_id": "glkvm-native",
+  "package_version": "0.1.10",
+  "source_commit": "aee365c9c9e5e6da94cbe9db0a0acd32787f586e",
+  "source_repo": "https://github.com/gaofeng21cn/glkvm-native.git",
+  "source_root": ".",
+  "archive_sha256": "sha256:b7914f39460cf9bd9fc8aa7884660d6e086ac73bcc507ae898a4369a2b2bfd62",
+  "file_count": 60,
+  "content_lock": {
+    "algorithm": "sha256",
+    "canonicalization": "ordered_path_length_file_length_bytes",
+    "digest": "sha256:ab1caa399910d8d5d0dc014585fe426f9d0ab50747d5297f87527777104f18cd"
+  }
+}
