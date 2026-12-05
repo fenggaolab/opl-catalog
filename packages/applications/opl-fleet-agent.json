@@ -160,10 +160,9 @@
     "icon_ref": "Resources/AppIcon.png"
   },
   "v2_release": {
-    "version": "0.2.58",
-    "source_commit": "881107e38c6e9f0b116551c734c3ff106ea1358c",
-    "payload_manifest_ref": "payloads/opl-fleet-agent-0.2.58.json",
-    "payload_sha256": "sha256:2bb60f2a3b50dca8d463224b748154f4d67619d040f197e69a31190b1c5c84d9",
-    "icon_ref": "Resources/AppIcon.png"
+    "version": "0.2.62",
+    "source_commit": "3ee52f3006891f565058a71a18e971d7093b05e6",
+    "payload_manifest_ref": "payloads/opl-fleet-agent-0.2.62.json",
+    "payload_sha256": "sha256:69a3bf7c4d36ba4a1b640179ece8ce960ff501cad8e015f2dea7e5de34c1b016"
   }
 }
