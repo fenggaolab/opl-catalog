@@ -21476,7 +21476,7 @@
       "version": "0.4.16",
       "visibility": "public",
       "manifest_path": "packages/applications/photo-steward.json",
-      "manifest_sha256": "sha256:bdeaac23273af823dc2b027950c8ce75946fd50c2ffb5b8b4f4b87c20b4efb5c",
+      "manifest_sha256": "sha256:68ed72f2657102a7299bc12ca8ada202afd318cc74a12867daf86fa50f0bce4a",
       "payload_path": "packages/payloads/photo-steward-0.4.16.json",
       "payload_sha256": "sha256:c502eac757130fada0b80dc85e68ab8fbef9c2ab093f7a9478426c722e42eac9",
       "allowlist_path": "allowlists/photo-steward.json",
@@ -21682,10 +21682,10 @@
         "owner_package_manifest_ref": "plugins/photo-steward/opl-package.json",
         "owner_package_descriptor_ref": "opl-package.json",
         "v2_release": {
-          "version": "0.4.18",
-          "source_commit": "b8e3d8066ccd6c96e0e484d44974a6f3d239480d",
-          "payload_manifest_ref": "payloads/photo-steward-0.4.18.json",
-          "payload_sha256": "sha256:2f31564cf70627e8ec6faab5968cdd442f59a19f57e714be6d187231b256809e",
+          "version": "0.4.20",
+          "source_commit": "96cd58ee6351a761f451929d1ecbea130f9bb3ef",
+          "payload_manifest_ref": "payloads/photo-steward-0.4.20.json",
+          "payload_sha256": "sha256:4e3d5662185decf78bb6b380ee9f2774f9d9d3fe1aad373ff9c963f7c4a574a8",
           "icon_ref": "assets/branding/photo-steward-logo.png"
         }
       },
