@@ -750,10 +750,10 @@
   "owner_package_descriptor_ref": "opl-package.json",
   "source_manifest_ref": "mac-media-assets/contracts/opl_capability_package_manifest.json",
   "v2_release": {
-    "version": "0.2.15",
-    "source_commit": "4d496d7a7303d92273ceaa193def6644f8033a00",
-    "payload_manifest_ref": "payloads/mac-media-assets-0.2.15.json",
-    "payload_sha256": "sha256:61e1b118ccb693f9a3f7bc1e938ecbe9b702f1ae041864b9c721de14117ff0fa",
+    "version": "0.2.16",
+    "source_commit": "bad6aa4ed08da2e46114534f80ec21d52587b90e",
+    "payload_manifest_ref": "payloads/mac-media-assets-0.2.16.json",
+    "payload_sha256": "sha256:5c4b31ef2608a267d9f8ba465c1c8dc4127b8f3576c5c0676b8418bba039f292",
     "icon_ref": "assets/branding/mac-media-assets-logo.png"
   }
 }
