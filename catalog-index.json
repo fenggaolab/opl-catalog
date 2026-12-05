@@ -7047,7 +7047,7 @@
       "version": "0.4.4",
       "visibility": "public",
       "manifest_path": "packages/agents/mag.json",
-      "manifest_sha256": "sha256:179715946aefb962212badfda41d69be6e179480afa40d4221c7d99a26f94cab",
+      "manifest_sha256": "sha256:916dd7d41987caf3a8d488789768fba6484c90514ad1551f3d2a1aed54763215",
       "payload_path": "packages/payloads/mag-0.4.4.json",
       "payload_sha256": "sha256:c45eed485539fa53db1280e60d90b4d4886671761fc3449b2845bf87388f586e",
       "allowlist_path": "allowlists/mag.json",
@@ -7358,10 +7358,10 @@
           }
         },
         "v2_release": {
-          "version": "0.4.8",
-          "source_commit": "effeaec9f7377dca9cf59f85cb9042bb0f47d984",
-          "payload_manifest_ref": "payloads/mag-0.4.8.json",
-          "payload_sha256": "sha256:ce2175056ea9a3e8970ddc80c7468baead7bc7d8a21cb9daa1eeb72ae8e461ca",
+          "version": "0.4.11",
+          "source_commit": "aa13bedc76649bae14e821e6e8202357bf43fc93",
+          "payload_manifest_ref": "payloads/mag-0.4.11.json",
+          "payload_sha256": "sha256:2d871bda87db565b7c153e25bf7b64737e30954c241b583028f5d390a85d4fa3",
           "icon_ref": "assets/branding/medautogrant-logo.png"
         }
       },
