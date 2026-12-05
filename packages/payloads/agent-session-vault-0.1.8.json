@@ -1,0 +1,15 @@
+{
+  "package_format": "v2",
+  "package_id": "agent-session-vault",
+  "package_version": "0.1.8",
+  "source_commit": "387c77e4cf75752948fad44b0242e76bc438adbf",
+  "source_repo": "https://github.com/gaofeng21cn/agent-session-vault.git",
+  "source_root": ".",
+  "archive_sha256": "sha256:e128aba08113225d5c9c85ae31585000b63dfc6d9c982df623d84e05fa2237ed",
+  "file_count": 80,
+  "content_lock": {
+    "algorithm": "sha256",
+    "canonicalization": "ordered_path_length_file_length_bytes",
+    "digest": "sha256:4e112d4db0565dfee529c7c13e101c2aabb4881108b5cee62c60cf4e804ce250"
+  }
+}
