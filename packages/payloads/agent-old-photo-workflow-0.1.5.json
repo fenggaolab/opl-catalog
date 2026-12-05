@@ -1,0 +1,15 @@
+{
+  "package_format": "v2",
+  "package_id": "agent-old-photo-workflow",
+  "package_version": "0.1.5",
+  "source_commit": "6697d6e410494cbe689468be5ff44f902d4c317c",
+  "source_repo": "https://github.com/gaofeng21cn/agent-old-photo-workflow.git",
+  "source_root": ".",
+  "archive_sha256": "sha256:5763f0b01b42345d9a8869dedcc0a46bd42bb98d9acdc4187c81a291992867e0",
+  "file_count": 36,
+  "content_lock": {
+    "algorithm": "sha256",
+    "canonicalization": "ordered_path_length_file_length_bytes",
+    "digest": "sha256:9934ce53de2d12d5a501253aad8cdfcfd5fbbe14b24f4e8b1bbcbc050ec5f8f6"
+  }
+}
