@@ -176,9 +176,9 @@
   "owner_package_manifest_ref": "plugins/iphone-app-steward/opl-package.json",
   "owner_package_descriptor_ref": "opl-package.json",
   "v2_release": {
-    "version": "0.2.11",
-    "source_commit": "2503321ede73521602f7c338bfbf1c8c1b03687e",
-    "payload_manifest_ref": "payloads/iphone-steward-0.2.11.json",
-    "payload_sha256": "sha256:6629dac0ff3568a82a1fccf87b794934890e097151decd1014bd43b3963d0907"
+    "version": "0.2.12",
+    "source_commit": "1356d9c0f6c46800be87dedc78684ef615b2ed25",
+    "payload_manifest_ref": "payloads/iphone-steward-0.2.12.json",
+    "payload_sha256": "sha256:0947614ee0e52edcdba4e87b7f5bba8a646703c2be92068ed71fd05b9059cbc2"
   }
 }
